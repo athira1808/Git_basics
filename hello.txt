@@ -1,6 +1,6 @@
 Hello Git
 Welcome to the Git world
 iam Athira 
-I am a Quick learner 
+I am a Quick runner
 
 ECHO is on.
